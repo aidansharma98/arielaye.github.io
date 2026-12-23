@@ -14,7 +14,7 @@ nav_order: 2
 <div class="publications">
   † indicates co-first authors.
   <h1>Journal Papers</h1>
-  {% bibliography -f papers %}
+  {% bibliography -f papers --sort_by none %}
 
   <h1>Conference Proceedings</h1>
     {% bibliography -f proceedings %}
