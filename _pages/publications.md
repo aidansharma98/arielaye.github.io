@@ -14,14 +14,15 @@ nav_order: 2
 <div class="publications">
   † indicates co-first authors.
   <h1>Journal Papers</h1>
+    {% bibliography -f papers --group_by year --group_order descending %}
     <h2 class="bibliography">Accepted</h2>
-      {% bibliography -f papers --sort_by none --group_by none -q '@*[year="Accepted"]' %}
+      {% bibliography -f accepted --sort_by none --group_by none %}
     <h2 class="bibliography">In Revision</h2>
-      {% bibliography -f papers --sort_by none --group_by none -q '@*[year="In Revision"]' %}
+      {% bibliography -f inrevision --sort_by none --group_by none %}
     <h2 class="bibliography">Under Review</h2>
-      {% bibliography -f papers --sort_by none --group_by none -q '@*[year="Under Review"]' %}
+      {% bibliography -f underreview --sort_by none --group_by none %}
     <h2 class="bibliography">In Prep</h2>
-      {% bibliography -f papers --sort_by none --group_by none -q '@*[year="In Prep"]' %}
+      {% bibliography -f inprep --sort_by none --group_by none %}
   
   <h1>Conference Proceedings</h1>
     {% bibliography -f proceedings --group_by year --group_order descending %}
